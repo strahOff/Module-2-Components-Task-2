@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/Module-2-Components-Task-2.github.io/static/css/main.4f485aa7.css",
-    "main.js": "/Module-2-Components-Task-2.github.io/static/js/main.bf526c42.js",
-    "index.html": "/Module-2-Components-Task-2.github.io/index.html",
-    "main.4f485aa7.css.map": "/Module-2-Components-Task-2.github.io/static/css/main.4f485aa7.css.map",
-    "main.bf526c42.js.map": "/Module-2-Components-Task-2.github.io/static/js/main.bf526c42.js.map"
+    "main.css": "/strahOff.github.io/static/css/main.4f485aa7.css",
+    "main.js": "/strahOff.github.io/static/js/main.bf526c42.js",
+    "index.html": "/strahOff.github.io/index.html",
+    "main.4f485aa7.css.map": "/strahOff.github.io/static/css/main.4f485aa7.css.map",
+    "main.bf526c42.js.map": "/strahOff.github.io/static/js/main.bf526c42.js.map"
   },
   "entrypoints": [
     "static/css/main.4f485aa7.css",
